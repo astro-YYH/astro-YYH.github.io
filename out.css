@@ -105,7 +105,7 @@ img#temp_slice {
 }
 
 #basic_info a:hover {
-    color: blue;
+    color: #a8d4ff;
     text-decoration: none;
 }
 
@@ -290,4 +290,122 @@ hr.main {
     width: auto;                  /* preserve aspect ratio */
     object-fit: contain;
     display: block;
+}
+
+/* ---- Homepage sections ---- */
+
+/* Row of quick links (CV, ADS, Scholar, ...) styled as buttons */
+.link_row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 10px 0 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.link_row a {
+    padding: 6px 16px;
+    border: 1px solid rgb(20, 20, 20);
+    color: rgb(20, 20, 20);
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.35);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.link_row a:hover {
+    background-color: #212931;
+    color: white;
+}
+
+.main_box .topic_list,
+.main_box .pub_list {
+    font-family: inherit;
+    font-size: 20px;
+    padding-bottom: 0;
+}
+
+.topic_list li,
+.pub_list li {
+    margin-bottom: 10px;
+}
+
+p.note {
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* One line item with a description on the left and a date on the right */
+.entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.entry .entry_title {
+    display: block;
+}
+
+.entry em {
+    font-size: 18px;
+}
+
+.entry .entry_date {
+    flex-shrink: 0;
+    text-align: right;
+}
+
+/* ---- Others page: text beside a photo, then a row of photos ---- */
+
+.two_col {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.two_col_text {
+    flex: 1;
+}
+
+.two_col .photo {
+    flex: 0 0 45%;
+}
+
+.two_col .photo img {
+    width: 100%;
+    height: auto;
+}
+
+figure.photo {
+    margin: 0;
+    text-align: center;
+}
+
+figure.photo img {
+    display: block;
+    margin: 0 auto 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+figure.photo figcaption {
+    font-style: italic;
+    font-size: 18px;
+}
+
+/* Photos share one height so mixed portrait/landscape images line up */
+.photo_row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 10px;
+}
+
+.photo_row .photo img {
+    height: 400px;
+    width: auto;
 }

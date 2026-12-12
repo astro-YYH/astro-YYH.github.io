@@ -14,6 +14,9 @@
     <div id="bg">
 
         <div id="Yang">
+            <div class="profile_frame">
+                <img src="pics/me_Sydney.jpeg" alt="Yanhui Yang in front of the Sydney Opera House" width="1024" height="1024">
+            </div>
             <div id="big_name">YANHUI YANG</div>
             <div id="basic_info">
                 <a href="https://www.ucr.edu" target="_blank">University of California, Riverside&emsp;</a>
@@ -32,14 +35,16 @@
 
 
         <div class="main_box">
-            <h2>The Goku simulations for cosmological emulation</h2>
+            <h2>The Goku simulations and cosmological emulation</h2>
             <p>
             The standard model of cosmology, known as the ΛCDM model, has been remarkably successful in explaining the large-scale structure of the Universe. However, recent observations suggest that the model might be incomplete, motivating the need for more sophisticated models that can accurately describe the Universe's evolution.
             </p>
             <p>
             We developed Goku, a state-of-the-art suite of cosmological N-body simulations designed for cosmological emulation. Goku covers a 10-dimensional parameter space that includes the ΛCDM parameters and key extensions—dynamical dark energy, massive neutrinos, the effective number of neutrino species, and the running of the primordial scalar spectral index. The suite enables precise predictions for cosmological surveys such as DESI, LSST, and Euclid, facilitating improved parameter inference and model testing.
             </p>
-            Developed within the MF-Box framework, Goku combines high- and low-fidelity simulations, reducing computational costs by ~94% compared with traditional single-fidelity methods. We have built GokuEmu, a Gaussian process emulator that can predict the matter power spectrum with high accuracy across a parameter space of unprecedented dimensionality.
+            <p>
+            Developed within the MF-Box framework, Goku combines high- and low-fidelity simulations, reducing computational costs by ~94% compared with traditional single-fidelity methods. With the suite, we first built GokuEmu, a Gaussian process emulator that predicts the matter power spectrum across a parameter space of unprecedented dimensionality.
+            </p>
 
             <div class="pic" style="width: 100%;">
                 <a href="pics/Goku_visual.png" target="_blank">
@@ -49,13 +54,31 @@
                 <em>Matter density fields from one of the HF simulations at z = 0 and its LF counterparts</em>
             </div>
 
-            <p>For more information, please find our paper <a href="https://arxiv.org/abs/2501.06296" target="_blank">Goku: A 10-Parameter Simulation Suite for Cosmological Emulation</a>.</p>
+            <div class="clear"></div>
+
+            <p>
+            We then developed GokuNEmu, a neural-network emulator for the nonlinear matter power spectrum in the same 10-dimensional parameter space. Building on a systematic study of how to design and optimize neural networks for multi-fidelity emulation, GokuNEmu predicts the power spectrum with ~0.5% accuracy in milliseconds, making it practical for parameter inference beyond ΛCDM.
+            </p>
+
+            <h3>References</h3>
+            <ol class="pub_list">
+                <li><b>Yanhui Yang</b>, Simeon Bird, and Ming-Feng Ho.
+                    <a href="https://doi.org/10.1103/PhysRevD.111.083529" target="_blank">Ten-parameter simulation suite for
+                    cosmological emulation beyond ΛCDM</a>. <em>Phys. Rev. D</em>, 111, 083529 (2025).
+                    [<a href="https://arxiv.org/abs/2501.06296" target="_blank">arXiv</a>]</li>
+                <li><b>Yanhui Yang</b>, Simeon Bird, Ming-Feng Ho, and Mahdi Qezlou.
+                    <a href="https://doi.org/10.1103/cqrc-k8wq" target="_blank">Design and optimization of neural networks
+                    for multifidelity cosmological emulation</a>. <em>Phys. Rev. D</em>, 113, 043508 (2026).</li>
+                <li><b>Yanhui Yang</b>, Simeon Bird, Ming-Feng Ho, and Mahdi Qezlou.
+                    <a href="https://doi.org/10.1103/8yzy-t59w" target="_blank">Ten-dimensional neural network emulator for
+                    the nonlinear matter power spectrum</a>. <em>Phys. Rev. Lett.</em>, 136, 061001 (2026).</li>
+            </ol>
 
             <div class="clear"></div>
 
             <hr class="main">
 
-            <h2>The Astrid simulation</h2>
+            <h2>The Astrid simulation and baryonic effects on matter clustering</h2>
             <p>As the largest-ever cosmological hydrodynamical simulation completed to z = 0 (the present day), Astrid provides a detailed view of the standard cosmological model's predictions for a wide range of topics in galaxy and structure formation. One timely application is using Astrid's detailed models of black hole formation and mergers to study the gravitational-wave background indicated by recent pulsar timing array measurements. Another is making predictions for the Rubin Observatory's Legacy Survey of Space and Time. Astrid's large dynamic range enables both detailed, high-resolution studies of galaxy and massive black hole evolution and systematic studies of rare, massive systems across a large cosmic volume. Astrid enables studies of high-redshift galaxies and black holes that are valuable for current and future observatories and surveys, such as the James Webb Space Telescope, LISA, and DESI.</p>
 
             <div class="pic" style="width: 100%;">
@@ -67,7 +90,20 @@
             <p>For more information, please visit the <a href="https://astrid.psc.edu" target="_blank">Astrid website</a>.</p>
             
             <p>
-            My role in the Astrid project involves running the Subfind halo-finding algorithm within the AREPO code to identify subhalos and galaxies in the simulation. This process is essential for analyzing the formation and evolution of galaxies and supermassive black holes. Additionally, I contributed to running the simulation down to z = 0. Currently, I am working on a dark matter-only version of Astrid, which will be compared to the hydrodynamical version to assess the impact of baryonic physics on large-scale cosmic structures.</p>
+            My role in the Astrid project involves running the Subfind halo-finding algorithm within the AREPO code to identify subhalos and galaxies in the simulation. This process is essential for analyzing the formation and evolution of galaxies and supermassive black holes. Additionally, I contributed to running the simulation down to z = 0.</p>
+
+            <p>
+            To measure how baryonic physics changes the clustering of matter, I ran a dark-matter-only counterpart of Astrid and compared its matter power spectrum with that of the hydrodynamical run. Astrid shows substantially weaker baryonic suppression than several other hydrodynamical simulations, with negligible suppression at z = 0. Astrid follows black-hole dynamics with a subgrid dynamical-friction model rather than the artificial repositioning used in many other simulations; our results suggest that part of the stronger suppression found elsewhere may arise from numerical artifacts associated with black-hole repositioning. Since baryonic effects are a major systematic for weak-lensing surveys such as LSST and Roman, this result matters for precision cosmology.
+            </p>
+
+            <h3>References</h3>
+            <ol class="pub_list">
+                <li><b>Yanhui Yang</b>, Simeon Bird, Yihao Zhou, Tiziana Di Matteo, Rupert Croft, Yueying Ni, and Nianyi Chen.
+                    <a href="https://doi.org/10.3847/2041-8213/ae8dc6" target="_blank">Matter Clustering in Astrid: Reduced
+                    Baryonic Suppression from Realistic Black Hole Dynamics</a>. <em>ApJL</em>, 1007, L20 (2026).</li>
+            </ol>
+
+            <hr class="main">
 
             <h2>Simulations of radiative turbulent mixing layers</h2>
 
@@ -91,9 +127,19 @@
                 <em>Column densities of ions saturate at high Mach numbers</em>
             </div>
 
-            <p>For more information, please refer to our paper: <a href="https://arxiv.org/abs/2205.15336" target="_blank">Radiative turbulent mixing layers at high Mach numbers</a>.</p>
-
             <div class="clear"></div>
+
+            <h3>References</h3>
+            <ol class="pub_list">
+                <li><b>Yanhui Yang</b> and Suoqing Ji.
+                    <a href="https://doi.org/10.1093/mnras/stad264" target="_blank">Radiative turbulent mixing layers at high
+                    Mach numbers</a>. <em>MNRAS</em>, 520, 2148 (2023).
+                    [<a href="https://arxiv.org/abs/2205.15336" target="_blank">arXiv</a>]</li>
+            </ol>
+
+            <p class="note">For a complete list of publications, see
+                <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0001-6221-6024&sort=date%20desc%2C%20bibcode%20desc&p_=0" target="_blank">NASA ADS</a>
+                or my <a href="CV.pdf" target="_blank">CV</a>.</p>
         </div>
 
 

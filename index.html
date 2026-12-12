@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="utf-8">
     <meta name="google-site-verification" content="cNfQOBROgnZvpviNEn_TfeDhQ-WiUk5M8RkPFckUVDA" />
+    <meta name="description" content="Yanhui Yang, Ph.D. candidate at UC Riverside working on computational cosmology: cosmological simulations, emulation, and baryonic effects on matter clustering.">
     <link rel="stylesheet" type="text/css" href="out.css">
     <title>YANHUI YANG Home</title>
 </head>
@@ -14,13 +16,13 @@
 
         <div id="Yang">
             <div class="profile_frame">
-                <img src="pics/me_Sydney.jpeg" alt="Yanhui Yang in front of the Sydney Opera House" width="768" height="1024">
+                <img src="pics/me_Sydney.jpeg" alt="Yanhui Yang in front of the Sydney Opera House" width="1024" height="1024">
             </div>
             <div id="big_name">YANHUI YANG</div>
             <div id="basic_info">
                 <a href="https://www.ucr.edu" target="_blank">University of California, Riverside&emsp;</a>
-                <Address>900 University Avenue, Riverside, CA&emsp;</Address>
-                Email: yyang440@ucr.edu&emsp;
+                <address>900 University Avenue, Riverside, CA&emsp;</address>
+                Email: <a href="mailto:yyang440@ucr.edu">yyang440@ucr.edu</a>&emsp;
             </div>
         </div>
 
@@ -31,62 +33,109 @@
             <div class="nav"><a href="others.html">Others</a></div>
         </div>
 
-
-
-
-
         <div class="main_box">
             <h1>Welcome to Yanhui's homepage!</h1>
 
-            <p>I am currently a Ph.D. student studying theoretical and computational astrophysics and cosmology at the
-            University of California, Riverside. Learn more about me by exploring the website, and feel free to contact me if
-                anything interests you!</p>
+            <p>I am a Ph.D. candidate in physics at the University of California, Riverside, advised by
+                Prof. Simeon Bird. My primary research is in cosmology: I build cosmological simulations and emulators that
+                make accurate predictions of the large-scale structure of the Universe, and I study how dark energy,
+                neutrinos, and baryonic physics shape the clustering of matter measured by surveys such as DESI, Euclid,
+                LSST, and Roman. I am also broadly interested in astrophysics on smaller scales, from galaxy formation and
+                supermassive black holes (~kpc) to the turbulent mixing of multiphase gas around galaxies (~pc). Feel free to contact me if anything here interests you!</p>
 
-            <p>My research focuses on cosmology and galaxy formation, using supercomputers and advanced numerical techniques to model the Universe's complex evolution. My work spans a wide range of spatial scales—from turbulent mixing layers in the medium surrounding galaxies (~pc) to individual galaxies (~kpc) and the large-scale structure of the Universe (~Mpc). These theoretical predictions are essential for interpreting data from major astronomical surveys, including the Nancy Grace Roman Space Telescope, LSST, CSST, and JWST. By comparing predictions from simulations with observations, we can identify the models that best describe galaxy formation and evolution and the growth of cosmic structures from primordial perturbations.</p>
+            <div class="link_row">
+                <a href="CV.pdf" target="_blank">CV</a>
+                <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0001-6221-6024&sort=date%20desc%2C%20bibcode%20desc&p_=0" target="_blank">NASA ADS</a>
+                <a href="https://scholar.google.com/citations?user=CQH4plIAAAAJ&hl=en" target="_blank">Google Scholar</a>
+                <a href="https://orcid.org/0000-0001-6221-6024" target="_blank">ORCID</a>
+                <a href="https://github.com/astro-YYH" target="_blank">GitHub</a>
+            </div>
 
-            <p><a href="CV.pdf" target="_blank">Click here</a> to download my CV.</p>
+            <hr class="main">
+            <h2>Research</h2>
+
+            <p>My work centers on cosmology and extends to the galaxy-scale physics that affects it: processes inside
+                galaxies, such as black-hole feedback, redistribute matter and change the clustering that cosmological
+                surveys measure.</p>
+
+            <ul class="topic_list">
+                <li><strong>Large-scale structure and cosmology.</strong> Surveys such as DESI, Euclid, LSST, and the
+                    Nancy Grace Roman Space Telescope need predictions of nonlinear matter clustering that remain affordable
+                    beyond ΛCDM. I developed Goku, a multi-fidelity suite of N-body simulations spanning a 10-dimensional
+                    parameter space that includes dynamical dark energy, massive neutrinos, the effective number of neutrino
+                    species, and the running of the spectral index; combining low- and high-fidelity simulations reduces
+                    the computational cost by ~94%. Neural-network emulators trained on Goku predict the nonlinear matter
+                    power spectrum with ~0.5% accuracy in milliseconds.</li>
+                <li><strong>Galaxy formation and black holes.</strong> Using the Astrid hydrodynamical simulation, I found
+                    that baryonic suppression of matter clustering is substantially weaker than in several other
+                    simulations, suggesting that part of the stronger suppression elsewhere may arise from numerical
+                    treatments of black-hole dynamics.</li>
+                <li><strong>Multiphase gas around galaxies.</strong> With hydrodynamic simulations, I studied radiative
+                    turbulent mixing layers, where hot and cool gas mix and cool, at high Mach numbers, a process relevant
+                    to galactic winds and the circumgalactic medium.</li>
+            </ul>
+
+            <p>See the <a href="research.html">Research</a> page for more details and the corresponding papers.</p>
+
+            <hr class="main">
+            <h2>Recent Talks</h2>
+
+            <div class="entry">
+                <div><span class="entry_title">Weak Baryonic Suppression in Astrid: A Challenge for Precision Cosmology</span>
+                    <em>Invited seminar, University of Kansas</em></div>
+                <div class="entry_date">Sep. 2026</div>
+            </div>
+            <div class="entry">
+                <div><span class="entry_title">Weak Baryonic Suppression in Astrid: A Challenge for Precision Cosmology</span>
+                    <em>Cosmology from Home 2026</em></div>
+                <div class="entry_date">Sep. 2026</div>
+            </div>
+            <div class="entry">
+                <div><span class="entry_title">Cosmological Emulation based on the Goku Simulations in a 10-Dimensional Parameter Space</span>
+                    <em>PPC2026, UNSW Sydney</em></div>
+                <div class="entry_date">Aug. 2026</div>
+            </div>
+            <div class="entry">
+                <div><span class="entry_title">Weak Baryonic Suppression in Astrid: A Challenge for Roman Weak Lensing Cosmology</span>
+                    <em>Shifting Landscapes in Astrophysics, Caltech/IPAC</em></div>
+                <div class="entry_date">Jul. 2026</div>
+            </div>
+            <div class="entry">
+                <div><span class="entry_title">Modeling Cosmic Large-Scale Structure Beyond ΛCDM with Simulations and Emulation</span>
+                    <em>Invited seminar, Fudan University</em></div>
+                <div class="entry_date">Oct. 2025</div>
+            </div>
+
+            <p class="note">The full list is in my <a href="CV.pdf" target="_blank">CV</a>.</p>
+
             <hr class="main">
             <h2>Education</h2>
-            
-            <div class="left_div">Ph.D. program in Physics&emsp;
-                <em>University of California, Riverside</em> 
+
+            <div class="entry">
+                <div><span class="entry_title">Ph.D. in Physics (Astronomy concentration)</span>
+                    <em>University of California, Riverside</em></div>
+                <div class="entry_date">Sep. 2022–present</div>
             </div>
-            <div class="right_div" style="height: 35px;">Sep. 2022–present</div>
-
-            <div class="left_div">B.S. in Astronomy&emsp;
-                <em>University of Science and Technology of China</em> 
+            <div class="entry">
+                <div><span class="entry_title">B.S. in Astronomy</span>
+                    <em>University of Science and Technology of China</em></div>
+                <div class="entry_date">Jul. 2021</div>
             </div>
-            <div class="right_div" style="height: 35px;">July 2021</div>
-            <div class="clear"></div>
-            <hr class="main">
-
-            <h2>Publications</h2>
-
-            Please check <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0001-6221-6024&sort=date%20desc%2C%20bibcode%20desc&p_=0" target="_blank">NASA ADS</a> for a list of my publications. Alternatively, you can find my Google Scholar profile <a href="https://scholar.google.com/citations?user=CQH4plIAAAAJ&hl=en" target="_blank">here</a>.
-
-            <div class="clear"></div>
-            <hr class="main">
-
 
         </div>
-
-
-
 
         <div id="update">
             <hr class="new">
-            <script id="update" language="JavaScript">
-
-                var LastUpdated = document.lastModified;
-                document.writeln("Last updated " + LastUpdated);
-
+            <span id="last_updated"></span>
+            <script>
+                // Show when this page was last modified, e.g. "Last updated Dec 11, 2026".
+                document.getElementById("last_updated").textContent = "Last updated " +
+                    new Date(document.lastModified).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
             </script>
-
-
-
         </div>
 
-</body>
+    </div>
 
+</body>
 
 </html>

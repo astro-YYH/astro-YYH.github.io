@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="utf-8">
     <link rel="stylesheet" type="text/css" href="out.css">
     <title>YANHUI YANG Others</title>
 </head>
@@ -12,11 +13,14 @@
     <div id="bg">
             
         <div id="Yang">
+            <div class="profile_frame">
+                <img src="pics/me_Sydney.jpeg" alt="Yanhui Yang in front of the Sydney Opera House" width="1024" height="1024">
+            </div>
             <div id="big_name">YANHUI YANG</div>
             <div id="basic_info">
                 <a href="https://www.ucr.edu" target="_blank">University of California, Riverside&emsp;</a>
-                <Address>900 University Avenue, Riverside, CA&emsp;</Address>
-                Email: yyang440@ucr.edu&emsp;
+                <address>900 University Avenue, Riverside, CA&emsp;</address>
+                Email: <a href="mailto:yyang440@ucr.edu">yyang440@ucr.edu</a>&emsp;
             </div>
         </div>
 
@@ -31,74 +35,54 @@
 
         <div class="main_box">
 
-            Here, I share some of the meaningful and special activities in my life.
+            <p>Here, I share some of the meaningful and special activities in my life.</p>
 
             <h2>Hair Donation</h2>
 
-            <div id="donation_describe" style="height: 450px; float: left; width: 416px;">
-                At the beginning of 2019, I learned online about charities through which people could donate hair
-                to cancer patients. My hair was healthy and could help someone experiencing hair loss, so I decided
-                to grow it out and eventually donate it. In November 2020, I cut the hair I had grown for nearly two
-                years. By then, it was more than 30 cm long. I donated it to an organization called Tsingsi Hair
-                Donation Charity, which intended to use it to make a wig for a woman who had lost her hair due to chemotherapy.
+            <div class="two_col">
+                <div class="two_col_text">
+                    <p>At the beginning of 2019, I learned online about charities through which people could donate hair
+                        to cancer patients. My hair was healthy and could help someone experiencing hair loss, so I decided
+                        to grow it out and eventually donate it.</p>
+                    <p>In November 2020, I cut the hair I had grown for nearly two years. By then, it was more than 30 cm
+                        long. I donated it to an organization called Tsingsi Hair Donation Charity, which intended to use it
+                        to make a wig for a woman who had lost her hair due to chemotherapy.</p>
+                </div>
+                <figure class="photo">
+                    <a href="others/haircut.JPG" target="_blank"><img src="others/haircut.JPG" alt="My hair after the cut"></a>
+                    <figcaption>My hair</figcaption>
+                </figure>
             </div>
 
-            <div class="pic" style="height: 450px; float: left;">
-                <a href="others/haircut.JPG" target="_blank">
-                    <img src="others/haircut.JPG" alt="My hair"><br />
-                </a>
-                <em>My hair</em>
+            <div class="photo_row">
+                <figure class="photo">
+                    <a href="others/long_hair.JPG" target="_blank"><img src="others/long_hair.JPG" alt="Me with long hair"></a>
+                    <figcaption>Me with hair</figcaption>
+                </figure>
+                <figure class="photo">
+                    <a href="others/bald.PNG" target="_blank"><img src="others/bald.PNG" alt="Me after shaving my head"></a>
+                    <figcaption>Me with no hair</figcaption>
+                </figure>
+                <figure class="photo">
+                    <a href="others/hair_certificate.jpg" target="_blank"><img src="others/hair_certificate.jpg" alt="Certificate of hair donation"></a>
+                    <figcaption>Certificate of donation</figcaption>
+                </figure>
             </div>
-
-            <div class="clear"></div>
-
-
-            <div class="pic" style="height: 536px;">
-                <a href="others/long_hair.JPG" target="_blank">
-                    <img src="others/long_hair.JPG" alt="Me with hair"><br />
-                </a>
-                <em>Me with hair</em>
-            </div>
-
-            <div class="pic" style="height: 536px; float: left;">
-                <a href="others/bald.PNG" target="_blank">
-                    <img src="others/bald.PNG" alt="Me with no hair"><br />
-                </a>
-                
-                <em>Me with no hair</em>
-            </div>
-
-            <div class="pic" style="height: 536px; float: left;">
-                <a href="others/hair_certificate.jpg" target="_blank">
-                    <img src="others/hair_certificate.jpg" alt="Certificate of Donation"><br />
-                </a>
-                <em>Certificate of Donation</em>
-            </div>
-
-            <div class="clear"></div>
-
-
-
 
         </div>
-
-
-
 
         <div id="update">
             <hr class="new">
-            <script id="update" language="JavaScript">
-
-                var LastUpdated = document.lastModified;
-                document.writeln("Last updated " + LastUpdated);
-
+            <span id="last_updated"></span>
+            <script>
+                // Show when this page was last modified, e.g. "Last updated Dec 11, 2026".
+                document.getElementById("last_updated").textContent = "Last updated " +
+                    new Date(document.lastModified).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
             </script>
-
-
-
         </div>
 
-</body>
+    </div>
 
+</body>
 
 </html>
